@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 70" fill="none" role="img" aria-label="SilentSignal Overlapping SS Logo with White Separator">
+
+  <path d="M30,25 
+           C30,15 50,15 50,25 
+           C50,35 30,35 30,45 
+           C30,55 50,55 50,45" 
+        stroke="#007bff" 
+        stroke-width="10" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+
+  <path d="M50,25 
+           C50,15 70,15 70,25 
+           C70,35 50,35 50,45 
+           C50,55 70,55 70,45" 
+        stroke="#FFFFFF" 
+        stroke-width="12" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+
+  <path d="M50,25 
+           C50,15 70,15 70,25 
+           C70,35 50,35 50,45 
+           C50,55 70,55 70,45" 
+        stroke="#007bff" 
+        stroke-width="10" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+</svg>
